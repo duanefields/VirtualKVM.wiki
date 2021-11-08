@@ -1,0 +1,1 @@
+There's no comment section on GitHub, maybe there should be. I opened this wiki to say that this software has helped give my iMac another year of purpose. Thank you for creating and maintaining VirtualKVM. It has saved me hours of my life by now.
